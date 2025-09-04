@@ -1,0 +1,74 @@
+/*
+This CSS file styles the popup window for the Productivity Tracker Chrome Extension.
+It defines the layout, fonts, colors, and overall appearance of the dashboard.
+*/
+
+/* --- Global Body Styles --- */
+body {
+    /* Sets the font for all text in the popup. */
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    /* Sets a minimum width for the popup to ensure content fits. */
+    min-width: 400px;
+    /* Adds internal spacing around all content. */
+    padding: 15px;
+    /* Sets a light gray background color for the popup window. */
+    background-color: #eee;
+}
+
+/* --- Container and General Layout --- */
+.container {
+    /* Centers all block-level content within the main container. */
+    text-align: center;
+}
+
+/* --- Heading Styles --- */
+h1 {
+    /* Sets the color of the main heading. */
+    color: #333;
+    /* Sets the font size of the main heading relative to the root font size. */
+    font-size: 1.5rem;
+}
+
+h2 {
+    /* Adds a subtle horizontal line under subheadings. */
+    border-bottom: 2px solid #eee;
+    /* Adds a little space below the horizontal line. */
+    padding-bottom: 5px;
+    /* Adds space above the subheading to separate it from the content above. */
+    margin-top: 20px;
+}
+
+/* --- Paragraph Styles --- */
+p {
+    /* Sets a standard font size for paragraph text. */
+    font-size: 15px;
+    /* Increases the space between lines for readability. */
+    line-height: 1.5;
+}
+
+/* --- Productivity Stats Section --- */
+#productivity-stats span {
+    /* Makes the total time values bold to stand out. */
+    font-weight: bold;
+}
+
+/* --- Website List Styles --- */
+#website-list {
+    /* Removes the default bullet points from the list. */
+    list-style-type: none;
+    /* Removes the default padding from the list. */
+    padding: 0;
+}
+
+#website-list li {
+    /* Sets a light background color for each list item (website entry). */
+    background-color: #f9f9f9;
+    /* Adds space between each list item. */
+    margin-bottom: 5px;
+    /* Adds internal padding to the list items for better spacing. */
+    padding: 8px;
+    /* Rounds the corners of the list items. */
+    border-radius: 4px;
+    /* Aligns the text to the left within each list item. */
+    text-align: left;
+}

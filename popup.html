@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productivity Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Productivity Analytics</h1>
+        <div id="productivity-stats">
+            <p>Total Productive Time: <span id="productive-time">0m</span></p>
+            <p>Total Unproductive Time: <span id="unproductive-time">0m</span></p>
+        </div> 
+
+        <hr>
+
+        <h2>Weekly Breakdown</h2>
+        <div id="weekly-chart-container">
+            <canvas id="weekly-chart"></canvas>
+        </div>
+
+        <hr>
+
+        <h2>Top Websites</h2>
+        <ul id="website-list"></ul>
+    </div>
+    <script src="popup.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</body>
+</html>
